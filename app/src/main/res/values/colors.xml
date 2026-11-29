@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shadow_bg">#080808</color>
+    <color name="shadow_primary">#E50914</color>
+    <color name="shadow_secondary">#8B0000</color>
+</resources>

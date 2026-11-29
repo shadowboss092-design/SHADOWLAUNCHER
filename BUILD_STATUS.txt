@@ -1,0 +1,12 @@
+SHADOW LAUNCHER — BUILD STATUS
+
+Static source repair performed:
+- Added androidx.compose.material:material-icons-extended so the Material icon set used by the UI is available.
+- Updated build instructions to accurately describe the missing Gradle wrapper scripts/JAR and unverified build status.
+
+Not verified:
+- No Android SDK or Android build-tools are installed in the build environment, so Gradle compilation and APK packaging could not be run here.
+- The project does NOT include app/src/main/jniLibs/arm64-v8a/libshadowjvm.so. Without this native JVM + graphics/input bridge, the app cannot run Minecraft Java Edition.
+- Microsoft sign-in needs a developer-provided Microsoft application client ID.
+
+Do not describe this source archive as a tested, playable Minecraft launcher APK.

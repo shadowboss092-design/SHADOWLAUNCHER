@@ -1,0 +1,2 @@
+-keep class com.shadowlauncher.game.NativeJavaBridge { *; }
+-keepclassmembers class * { native <methods>; }

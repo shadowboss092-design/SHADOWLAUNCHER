@@ -1,0 +1,15 @@
+SHADOW LAUNCHER — GitHub Actions APK build
+
+1. Extract this ZIP.
+2. Create a GitHub repository and upload the CONTENTS of the ShadowLauncher folder (so .github and app are at repository root).
+3. Open the repository's Actions tab.
+4. Select "Build SHADOW LAUNCHER APK" and click "Run workflow" (or push to main/master).
+5. When the workflow completes, open its run and download the artifact named "shadow-launcher-debug-apk".
+6. Extract the artifact; app-debug.apk is the installable debug build.
+
+Important limitation:
+This source tree does not contain app/src/main/jniLibs/arm64-v8a/libshadowjvm.so.
+The APK built by this workflow is the launcher shell only. Minecraft Java Edition will NOT run
+until a compatible Android JVM + graphics/input engine is integrated. The source README
+explains this requirement. Microsoft sign-in also requires a configured client ID and any
+required Microsoft/Mojang app approval.

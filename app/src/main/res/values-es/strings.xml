@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SHADOW LAUNCHER</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_versions">Versiones</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_accounts">Cuentas</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="play">JUGAR</string>
+    <string name="welcome">Bienvenido</string>
+    <string name="news">Noticias y anuncios</string>
+    <string name="recent">Jugado recientemente</string>
+</resources>
